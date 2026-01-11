@@ -1,4 +1,5 @@
 import { useState } from 'react'
+import { Plus } from 'lucide-react'
 
 function App() {
   const [todos, setTodos] = useState([])
@@ -41,7 +42,10 @@ function App() {
             placeholder="Add a new todo..."
             className="todo-input"
           />
-          <button onClick={addTodo} className="add-button">Add</button>
+          <button onClick={addTodo} className="add-button">
+            <Plus size={18} />
+            Add
+          </button>
         </div>
 
         <ul className="todo-list">

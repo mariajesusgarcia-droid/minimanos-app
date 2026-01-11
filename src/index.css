@@ -56,6 +56,9 @@ h1 {
 }
 
 .add-button {
+  display: flex;
+  align-items: center;
+  gap: 8px;
   padding: 12px 24px;
   background: #667eea;
   color: white;
