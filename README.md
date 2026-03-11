@@ -1,0 +1,1 @@
+# minimanos-app
